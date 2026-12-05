@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Hi! I am an incoming PhD student at the University of Queensland, supervised by Prof. Ruihong Qiu. My interests are: 
+Hi! I am an incoming PhD student at the University of Queensland, supervised by Prof. Ruihong Qiu. Previously, I received my MPhil in Computer Science from City University of Hong Kong, supervised by Prof. Chen Liu (<span style="color:green;font-weight:bold">VERY NICE PERSON!!!</span>). My interests are: 
 
 **1. Large Language Models (LLMs)**, with a particular focus on robustness, privacy, and the security of LLMs. Also I am interested in diffusion LLMs (dLLMs).
 
