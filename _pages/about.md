@@ -32,7 +32,7 @@ Previously, I gained experience mainly in computer vision and model acceleration
 ## Preprints and Publications
 
 ### Conference Papers
-
+* **Haochen Luo**; Sifan Lin; Xiaolong Luo; An Binh Minh; Yuan Zhang; Chen Liu. "Arbitrage-Free Implied Volatility Surface Reconstruction via Additive Martingales". International Conference on Learning Representations (ICLR) 2027.
 * **Haochen Luo**, Yifan Li, An Binh Minh, Xiaolong Luo, Zhengzhao Lai, Yuan Zhang, Chen Liu. "LiveOption: Evaluating LLM Agents in Structured Option Trading with Nonlinear Payoffs." Neural Information Processing Systems (NeurIPS) 2026, Evaluations and Datasets Track.
 * **Haochen Luo**, Yifan Li, Ho Tin Ko, An Binh Minh, Junjie Xu, Tang Pok Hin, Wang Chak WONG, Gao Yuan, Zhengzhao Lai, Yuan Zhang, Chen Liu. "
 QFinZero: A Unified Financial Toolchain for LLM-Based Trading Agents." ACL 2026 Demo. 
@@ -40,7 +40,6 @@ QFinZero: A Unified Financial Toolchain for LLM-Based Trading Agents." ACL 2026 
 * Zhong, Xuyang, **Haochen Luo**, and Chen Liu. "Dualoptim: Enhancing efficacy and stability in machine unlearning with dual optimizers." Neural Information Processing Systems (NeurIPS) 2025.
 
 ### Preprints
-* **Haochen Luo**; Sifan Lin; Xiaolong Luo; An Binh Minh; Yuan Zhang; Chen Liu. "Arbitrage-Free Implied Volatility Surface Reconstruction via Additive Martingales". [arXiv:2610.25671](https://arxiv.org/abs/2610.25671), 2026.
 * Ding Chen; **Haochen Luo**; Chen Liu. "CommuteProp: Decoupled Training for Communication Bound Split LLM Fine-Tuning". [arXiv:2610.05105](https://arxiv.org/abs/2610.05105), 2026.
 * **Haochen Luo**; Zhengzhao Lai; Junjie Xu; Yifan Li; Tang Pok Hin; Yuan Zhang; Chen Liu. "From Natural Language to Executable Option Strategies via Large Language Models". arXiv:2603.16434, 2026.
 * Jingning Xu; **Haochen Luo**; Chen Liu. "PDA: Text-Augmented Defense Framework for Robust Vision-Language Models against Adversarial Image Attacks". arXiv:2604.01010, 2026.
