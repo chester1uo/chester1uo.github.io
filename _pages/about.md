@@ -54,6 +54,7 @@ QFinZero: A Unified Financial Toolchain for LLM-Based Trading Agents." ACL 2026 
 
 * [Ho Tin Ko](https://b143kc47.github.io/) — long-time collaborator and mentor across our research projects.
 * [Zhengzhao Lai](https://onlyairnopods.github.io/) — collaborator on our research projects.
+* [Xiaolong Luo](https://frank66884.github.io/) - collaborator.
 
 Outside of academia, I have a keen interest in aviation ✈️ and photography 📷. Additionally, I am an experienced investor in the U.S. and Hong Kong stock markets, including derivatives.
 
